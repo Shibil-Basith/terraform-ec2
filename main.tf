@@ -63,12 +63,12 @@ resource "aws_instance" "example" {
 }
 
 resource "aws_security_group" "allow_tls" {
-  name        = "allow_tls"
+  name        = "allow_tls_calicut"
   description = "Allow TLS inbound traffic and all outbound traffic"
   vpc_id      = aws_default_vpc.default.id
 
   tags = {
-    Name = "allow_tls"
+    Name = "allow_tls_calicut"
   }
 }
 
